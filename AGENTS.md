@@ -3,7 +3,7 @@
 Version: 1.8.0
 Ngày update: 2026-11-05
 
-Áp dụng cùng quy tắc global và [quy tắc workspace](../.agents/AGENTS.md). Đây là chỉ đạo trực tiếp của user dành riêng VXKey.
+Áp dụng cùng quy tắc global và [quy tắc workspace](../AGENTS.md). Đây là chỉ đạo trực tiếp của user dành riêng VXKey.
 
 ## Track bảo trì dài hạn — chỉ user được đóng
 
